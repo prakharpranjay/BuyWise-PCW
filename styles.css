@@ -1,0 +1,181 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #e3f2fd);
+    color: #222;
+}
+
+.app-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 16px 40px;
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.app-header h1 {
+    margin: 0 0 8px;
+    font-size: 2.5rem;
+    color: #1a237e;
+}
+
+.app-header p {
+    margin: 0;
+    color: #455a64;
+}
+
+.search-section {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 16px 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    margin-bottom: 24px;
+}
+
+.search-section label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #607d8b;
+}
+
+.search-row {
+    display: flex;
+    gap: 8px;
+}
+
+.search-row input[type="text"] {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cfd8dc;
+    font-size: 1rem;
+}
+
+.search-row input[type="text"]:focus {
+    outline: none;
+    border-color: #3949ab;
+    box-shadow: 0 0 0 2px rgba(57, 73, 171, 0.2);
+}
+
+.search-row button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #3949ab, #5c6bc0);
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.1s ease;
+    box-shadow: 0 6px 16px rgba(57, 73, 171, 0.35);
+}
+
+.search-row button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(57, 73, 171, 0.45);
+}
+
+.search-row button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(57, 73, 171, 0.3);
+}
+
+.error {
+    margin-top: 8px;
+    color: #c62828;
+    font-size: 0.9rem;
+}
+
+.results-section h2 {
+    margin: 0 0 12px;
+    font-size: 1.4rem;
+    color: #1f2933;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 16px 18px 18px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #1a237e;
+}
+
+.card .title {
+    margin: 2px 0;
+    font-size: 0.95rem;
+    color: #37474f;
+}
+
+.card .price {
+    margin: 4px 0 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2e7d32;
+}
+
+.btn-buy {
+    align-self: flex-start;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: none;
+    background: #ff9800;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 6px 16px rgba(255, 152, 0, 0.45);
+    transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
+}
+
+.btn-buy:hover {
+    background: #fb8c00;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(255, 152, 0, 0.55);
+}
+
+.btn-buy:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.4);
+}
+
+.app-footer {
+    margin-top: 28px;
+    text-align: center;
+    color: #78909c;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+    .search-row {
+        flex-direction: column;
+    }
+
+    .search-row button {
+        width: 100%;
+    }
+}
+
